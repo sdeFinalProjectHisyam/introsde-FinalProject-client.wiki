@@ -7,11 +7,17 @@ Email: muhamad.binsaimin@studenti.unitn.it
 
 
 Client layer provide the way through which a user interacts with an application.<br/>
+
 For this project I have used only console application and the application is implemented for a fixed one user.<br/>
+
 When the application is run there is a introduction print for the user and user need to enter ‘Y/y’ to continue before being displayed to the main menu.<br/>
+
 This application will help the user to control his everyday physical activity, sleep and water consumption.It measure the amount of steps taken, hours of sleep took, and the amount of water consumed everyday.<br/>
+
 If the goal is hit a congratulation message is displayed with a quote from Foresmatic and if the goal is not hit quote from Quoteondesign is shown.<br/>
-This service communicate with the process-centric and business logic service.
+
+This service communicate with the process-centric and business logic service.<br/>
+
 At the main menu, user should type the number of operation that he wants to execute.
 
 ## The console application :
