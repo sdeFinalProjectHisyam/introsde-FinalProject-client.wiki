@@ -9,12 +9,12 @@ Email: muhamad.binsaimin@studenti.unitn.it
 
 ## Technology used:
 
-*The application was developed in java language
-*Eclipse Jee Neon was used as the Integrated Development Environment  (IDE).
-*SQLite was used to store the data at the database layer
-*All five layers were deployed with Heroku. 
-*The project used both RESTful and SOAP messaging protocol 
-*Apache Ant was used for automating the software build processes.
+* The application was developed in java language
+* Eclipse Jee Neon was used as the Integrated Development Environment  (IDE).
+* SQLite was used to store the data at the database layer
+* All five layers were deployed with Heroku. 
+* The project used both RESTful and SOAP messaging protocol 
+* Apache Ant was used for automating the software build processes.
 
 ## Project Architecture 
 
