@@ -3,8 +3,22 @@ Welcome to the introsde-FinalProject-client wiki!
 
 Student name: Muhamad Hisyam bin Saimin
 
+For this project, I have worked alone and hence the application is made to fulfill the requirement  of a single student. 
+
 Email: muhamad.binsaimin@studenti.unitn.it
 
+## Technology used:
+
+ -- The application was developed in java language
+ -- Eclipse Jee Neon was used as the Integrated Development Environment  (IDE).
+ -- SQLite was used to store the data at the database layer
+ -- All five layers were deployed with Heroku. 
+ -- The project used both RESTful and SOAP messaging protocol 
+ -- Apache Ant was used for automating the software build processes.
+
+## Project Architecture 
+
+![alt tag](https://github.com/sdeFinalProjectHisyam/introsde-FinalProject-client/blob/master/16395859_1505867256090983_1079867728_n.jpg)
 
 Client layer provide the way through which a user interacts with an application.<br/>
 
