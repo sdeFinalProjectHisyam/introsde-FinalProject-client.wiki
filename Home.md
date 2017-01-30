@@ -16,6 +16,7 @@ Email: muhamad.binsaimin@studenti.unitn.it
 * The project used both RESTful and SOAP messaging protocol 
 * Apache Ant was used for automating the software build processes.
 
+
 ## Project Architecture 
 
 ![alt tag](https://github.com/sdeFinalProjectHisyam/introsde-FinalProject-client/blob/master/16395859_1505867256090983_1079867728_n.jpg)
